@@ -9,4 +9,4 @@ Popular dinosaurs include:
 - **Triceratops** – Great for gathering berries and defending your camp.  
 - **Pteranodon** – A fast flying mount for scouting and traveling.  
 - **Spinosaurus** – Amphibious and extremely powerful in water and on land.  
-- **Therizinosaurus** – A dangerous herbivore with powerful claws.
+- **Therizinosaurus** – A dangerous herbivore with powerful claws. However, they prefer fruit to meat.. 
