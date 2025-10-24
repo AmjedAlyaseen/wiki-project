@@ -10,3 +10,5 @@ Popular dinosaurs include:
 - **Pteranodon** – A fast flying mount for scouting and traveling.  
 - **Spinosaurus** – Amphibious and extremely powerful in water and on land.  
 - **Therizinosaurus** – A dangerous herbivore with powerful claws.
+
+If you want to tame a new Dino, you must know its favorite food.
